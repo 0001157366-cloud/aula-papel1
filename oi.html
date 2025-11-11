@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <title>Site Simples</title>
+
+    <!-- Conecta o arquivo CSS externo -->
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- Título principal do site -->
+    <h1>Meu Site</h1>
+
+    <!-- Texto de instrução -->
+    <p>Digite seu nome:</p>
+
+    <!-- Campo de texto onde o usuário digita o nome -->
+    <!-- ⚠️ CORRIGIDO: o certo é id="nome" (antes estava td="nome") -->
+    <input id="nome" type="text" placeholder="Seu nome aqui">
+
+    <!-- Botão que chama a função enviar() no JavaScript -->
+    <button onclick="enviar()">Enviar</button>
+
+    <!-- Parágrafo onde a mensagem será exibida pelo JS -->
+    <p id="msg"></p>
+
+    <!-- Conecta o arquivo JavaScript -->
+    <script src="oi.js"></script>
+
+</body>
+</html>
+
